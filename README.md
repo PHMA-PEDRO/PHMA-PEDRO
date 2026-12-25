@@ -21,10 +21,10 @@ O código é privado por pertencer ao trabalho nas empresas.
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| [**Processador RISC-V com pipeline**](https://github.com/PHMA-PEDRO/Projeto-RISC-V-RV32I-) | Processador de 32 bits com 5 estágios para FPGA, feito em equipe na UFPE | SystemVerilog · Quartus · ModelSim |
+| [**Processador RISC-V com pipeline**](https://github.com/PHMA-PEDRO/Projeto-RISC-V-RV32I-) | Novas instruções e testes em um processador de 32 bits com 5 estágios, em equipe, a partir da base da disciplina na UFPE | SystemVerilog · Quartus · ModelSim |
 | [**Estação de temperatura e umidade**](https://github.com/PHMA-PEDRO/Sistemas-de-Condi-es-ambientais) | Registrador com ESP32, painel web na rede local e atualização pelo Wi-Fi | C++ · ESP32 · PlatformIO |
 | [**Data Lake Gateway API**](https://github.com/PHMA-PEDRO/data-lake-gateway) | API de ingestão com validação de dados e detecção de anomalia de preço | Python · FastAPI · PostgreSQL · Docker |
-| [**Tetris com Arduino**](https://github.com/PHMA-PEDRO/.exe) | Console portátil com matriz de LED e joystick, feito em equipe na UFPE | C++ · Arduino |
+| [**Tetris com Arduino**](https://github.com/PHMA-PEDRO/arduino-tetris) | Console portátil com matriz de LED e joystick, feito em equipe na UFPE | C++ · Arduino |
 
 ## Ferramentas
 
